@@ -1,7 +1,7 @@
 # Project Progress — Cylinder Testing Center Website
 
 **Last Updated:** 2026-12-14  
-**Current Phase:** Phase 3 — Launch-Ready (Photos Deferred per Owner; Ready for Final QA & Deployment Approval)
+**Current Phase:** Phase 4 — Deployed on Vercel (`https://cylindertestingcenter.vercel.app/`); Post-Launch Search Console & Google Business Profile Setup In Progress
 
 ---
 
@@ -64,12 +64,16 @@
     - Promoted Google Maps access to the top Hero section (clickable `Shewalewadi, Pune` location badge linking to the Google Maps listing + `Google Maps` / `Google Maps दिशा` directions button in Hero CTAs).
     - **Option 1 Cleanup (No Photos Yet):** Removed all `"Demo note"` and `"Placeholder"` markers/badges, deferred the Gallery section (removed `#gallery` links from header & footer), replaced the Hero placeholder SVG with a navy `Center Overview` quick-info card (`hero-info-card`) with verified center details + Google Maps link, and balanced alternating section backgrounds (`#contact` set to light background).
   - Verified `node --check js/script.js`, JSON-LD parsing (`LocalBusiness`, `3` offers), `83` EN/MR translation keys (`0` missing), and `0` demo/placeholder strings remaining in `index.html` or `js/script.js`. *(Visual browser re-check of the updated layout, mobile quickbar, and map embed pending user/browser review.)*
-- **Remaining Before Launch:**
-  1. Confirm domain preference (`.vercel.app` free URL vs custom domain) and finalize domain-dependent SEO files (`sitemap.xml`, `robots.txt` `Sitemap:` line, `canonical` `<link>`, `og:url` / `og:image`).
-  2. Run final QA pass (mobile + desktop layouts, `EN | मराठी` completeness, `tel:` / `wa.me` / Google Maps links, live map embed, console/network errors, accessibility).
-  3. *(Optional later)* Whenever real photos, PESO license number, or process steps are supplied, re-enable Gallery and update copy.
+  - Finalized `sitemap.xml`, `robots.txt` (`Sitemap:` directive), canonical `<link>`, `og:url`, and JSON-LD `url` for `https://cylindertestingcenter.vercel.app/`.
+- **Remaining / Optional Later:**
+  1. Run final browser QA pass on live URL (`https://cylindertestingcenter.vercel.app/`) across mobile + desktop layouts, `EN | मराठी`, links, and embedded map.
+  2. *(Optional later)* Whenever real photos, PESO license number, or process steps are supplied, re-enable Gallery and update copy (and add `og:image`).
 
-### Phase 4 — Deploy (Only After Explicit Owner Approval)
-1. Walk through GitHub repository setup and Vercel free-plan deployment steps.
-2. Obtain owner's explicit approval before initializing/pushing to GitHub or deploying.
-3. Verify live deployed URL and share post-launch steps (Google Search Console sitemap submission + adding website URL to existing Google Business Profile / Google Maps listing).
+### Phase 4 — Deploy & Post-Launch
+- **Completed:**
+  - Initialized Git repository and pushed `main` to `https://github.com/sojalrajurkar-blip/CNG_Testing.git`.
+  - Owner deployed site to Vercel (`https://cylindertestingcenter.vercel.app/`).
+- **In Progress / Next:**
+  1. Commit and push finalized `sitemap.xml`, `robots.txt`, and canonical/`og:url`/JSON-LD `url` updates to GitHub (pending owner's confirmation).
+  2. Submit `https://cylindertestingcenter.vercel.app/sitemap.xml` in Google Search Console and request indexing.
+  3. Add `https://cylindertestingcenter.vercel.app/` as the Website URL on the existing Google Business Profile / Google Maps listing.

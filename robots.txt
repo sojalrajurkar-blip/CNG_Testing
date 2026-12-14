@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://cylindertestingcenter.vercel.app/sitemap.xml
