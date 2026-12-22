@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://cylindertestingcenter.vercel.app/sitemap.xml
+Sitemap: https://www.cngcylindertesting.in/sitemap.xml

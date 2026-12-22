@@ -2,8 +2,8 @@
 
 Official local business website for **Cylinder Testing Center** (`सिलेंडर टेस्टिंग सेंटर`) in **Shewalewadi, Pune, Maharashtra, India**.
 
-- **Live Site (English):** https://cylindertestingcenter.vercel.app/
-- **Live Site (Marathi):** https://cylindertestingcenter.vercel.app/mr
+- **Live Site (English):** https://www.cngcylindertesting.in/
+- **Live Site (Marathi):** https://www.cngcylindertesting.in/mr
 
 ## Technical Overview
 - Built with lightweight semantic **HTML5**, **CSS3**, and **Vanilla JavaScript** (no frameworks or external JS dependencies).

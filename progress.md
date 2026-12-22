@@ -1,7 +1,7 @@
 # Project Progress — Cylinder Testing Center Website
 
-**Last Updated:** 2026-12-15  
-**Current Phase:** Phase 4 — Live on Vercel (`https://cylindertestingcenter.vercel.app/`); Full Technical, Bilingual & Local SEO Optimization Pushed to GitHub (Post-Launch Verification & Search Console Setup Next)
+**Last Updated:** 2026-12-22  
+**Current Phase:** Phase 4 — Live on Custom Domain (`https://www.cngcylindertesting.in/`); Domain SEO Configuration Updated (Search Console & Google Business Profile Setup Pending)
 
 ---
 
@@ -43,10 +43,11 @@
   - Deployed site on Vercel (`https://cylindertestingcenter.vercel.app/`).
   - Executed live browser QA on `https://cylindertestingcenter.vercel.app/` (0 console/network errors on main site; identified `#top` sticky scroll bug, fixed locally).
   - Committed and pushed complete bilingual (`/`, `/mr`), structured data (`@graph` JSON-LD), `404.html`, `vercel.json`, `sitemap.xml`, FAQ/local coverage content, and branded PNG/ICO assets with owner approval.
+  - Migrated SEO configuration (`sitemap.xml`, `robots.txt`, canonicals, `hreflang`, Open Graph, Twitter Card, and JSON-LD URLs) from `https://cylindertestingcenter.vercel.app/` to primary domain `https://www.cngcylindertesting.in/`.
 - **Pending Manual Action / Post-Deploy Check:**
-  1. Verify live Vercel deployment across `https://cylindertestingcenter.vercel.app/`, `/mr`, `/sitemap.xml`, `/robots.txt`, and `/nonexistent` (`404.html`), including the 3 final mobile/hero/footer-link CSS refinements.
-  2. Verify ownership in Google Search Console, submit `https://cylindertestingcenter.vercel.app/sitemap.xml`, and request indexing for `/` and `/mr`.
-  3. Update the existing Google Business Profile / Google Maps listing with `https://cylindertestingcenter.vercel.app/` and apply the GBP checklist recommendations.
+  1. Verify live production endpoints across `https://www.cngcylindertesting.in/`, `/mr`, `/sitemap.xml`, and `/robots.txt`.
+  2. Verify ownership in Google Search Console for `https://www.cngcylindertesting.in/`, submit `https://www.cngcylindertesting.in/sitemap.xml`, and request indexing for `/` and `/mr`.
+  3. Update the existing Google Business Profile / Google Maps listing with `https://www.cngcylindertesting.in/` and apply the GBP checklist recommendations.
 
 ---
 

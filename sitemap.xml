@@ -4,20 +4,20 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml"
 >
   <url>
-    <loc>https://cylindertestingcenter.vercel.app/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://cylindertestingcenter.vercel.app/"/>
-    <xhtml:link rel="alternate" hreflang="mr" href="https://cylindertestingcenter.vercel.app/mr"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://cylindertestingcenter.vercel.app/"/>
-    <lastmod>2026-12-15</lastmod>
+    <loc>https://www.cngcylindertesting.in/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cngcylindertesting.in/"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://www.cngcylindertesting.in/mr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cngcylindertesting.in/"/>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://cylindertestingcenter.vercel.app/mr</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://cylindertestingcenter.vercel.app/"/>
-    <xhtml:link rel="alternate" hreflang="mr" href="https://cylindertestingcenter.vercel.app/mr"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://cylindertestingcenter.vercel.app/"/>
-    <lastmod>2026-12-15</lastmod>
+    <loc>https://www.cngcylindertesting.in/mr</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cngcylindertesting.in/"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://www.cngcylindertesting.in/mr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cngcylindertesting.in/"/>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
